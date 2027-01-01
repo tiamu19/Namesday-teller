@@ -5,8 +5,22 @@ String msg="please enter without interpunkce a maly pismena a bez mezer svatky";
 String msg2="U said: ";
 String msg3=" je: ";
 
-String j;
-float ja=0.1;
+String rok="2027";
+
+String m1="1.";
+String m2="2.";
+String m3="3.";
+String m4="4.";
+String m5="5.";
+String m6="6.";
+String m7="7.";
+String m8="8.";
+String m9="9.";
+String m10="10.";
+String m11="11.";
+String m12="12.";
+
+String date1="1.";
 
 
 
@@ -50,49 +64,19 @@ void setup() {
 }
 
 void loop() {
-  j=novyrok;
-  String karina;
-  j=radmila;
-  j=diana;
-  j=dalimil;
-  j=trikralove;
-  j=vilma;
-  j=cestmir;
-  j=vladan;
-  j=bretislav;
-  j=bohdana;
-  j=pravoslav;
-  j=edita;
-  j=radovan;
-  j=alice;
-  j=ctirad;
-  j=drahoslav;
-  j=vladislav;
-  j=doubravka;
-  j=ilona;
-  j=bela;
-  j=slavomir;
-  j=zdenek;
-  j=milena;
-  j=milos;
-  j=zora;
-  j=ingrid;
-  j=otylie;
-  j=zdislava;
-  j=robin;
-  j= marika;
-  j=ja;
   Serial.println(msg);
   Serial.println(msg1);
   while(Serial.available()==0) {}
   name=Serial.readString();
   Serial.print(msg2);
   Serial.println(name);
-  delay(d);
-  if(name==novyrok) {
+  if(Serial.readString()==novyrok) {
     Serial.print(name);
     Serial.print(msg3);
-    Serial.print(1.);
-    Serial.println(ja);
+    Serial.print(date1);
+    Serial.print(m1);
+    Serial.println(rok);
   }
+
+  delay(d);
 }
